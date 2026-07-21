@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "pluginId": "com.harborclient.plugins.tokyo-night",
-  "pluginVersion": "1.0.1",
+  "pluginVersion": "1.0.2",
   "algorithm": "Ed25519",
   "files": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "path": "manifest.json",
-      "sha256": "27c9b5ac6c2059a2c8739aa81df92848afd75a83b46b7541c2fc9b45c6d94ed2"
+      "sha256": "ab52c940c08abd4bc38fe36ae1f44fe765ea3b0b8564c881d9069400ac86c17b"
     },
     {
       "path": "package.json",
@@ -46,5 +46,5 @@
     }
   ],
   "keyId": "com.harborclient.plugins.tokyo-night",
-  "signature": "GNJMtd0+NUxb6ozp79gERZxLE9DX/1aP+gY2xTjeGLK5OQlZXesNSeynNuddvUX/fBTVrI6yapsAbApmVnxBBA=="
+  "signature": "YXGrB7K0111pmRFNKY5iaYiRwKWOhDpDLcqn19Ou7D5GaVUUzVSReqyDzEwGYrcHOJWTklPJsULofJYLwsMrCg=="
 }
