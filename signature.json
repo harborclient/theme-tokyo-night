@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "pluginId": "com.harborclient.plugins.tokyo-night",
+  "pluginVersion": "1.0.1",
+  "algorithm": "Ed25519",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "88ad380decbd9a1a6659c573833c96932dab32e7e0e88fa3353c98f758cd10b3"
+    },
+    {
+      "path": "exported.json",
+      "sha256": "8d395728676c2544e6cd0d8d634b7f05a22074a733da6b1f0a01ffc97c92e51f"
+    },
+    {
+      "path": "manifest.json",
+      "sha256": "27c9b5ac6c2059a2c8739aa81df92848afd75a83b46b7541c2fc9b45c6d94ed2"
+    },
+    {
+      "path": "package.json",
+      "sha256": "72763ebbf9a3302089f429574cb6f28827669d71aba8916b54ac84a5e1ddfee7"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "104897643eccd76aabc902c1596a859993816252284fd306cceea6c185d2ab1f"
+    },
+    {
+      "path": "README.md",
+      "sha256": "37eede03145218754708325e81238a0774b314bf9a511192e7265ebda26020be"
+    },
+    {
+      "path": "screenshot.png",
+      "sha256": "12507535e8742fe3519c5a7522a26da095cf0a138a2479c7c1979c1057e1da94"
+    },
+    {
+      "path": "scripts/plugin-sign.ts",
+      "sha256": "dc21f6daa2c0d454b53cc719524f41669c1f1a0319b80b50dc1f0b3fa3f796e3"
+    },
+    {
+      "path": "scripts/plugin-verify.ts",
+      "sha256": "555f897860b881817f6aa66a933a38fb31388b461b8fa1e9e9b6126b67bc18e0"
+    },
+    {
+      "path": "scripts/publish.sh",
+      "sha256": "dc3b65fefa4ab9c395de78808bedaca41a6f49a45baecea878f8db8c24ebd2f6"
+    }
+  ],
+  "keyId": "com.harborclient.plugins.tokyo-night",
+  "signature": "GNJMtd0+NUxb6ozp79gERZxLE9DX/1aP+gY2xTjeGLK5OQlZXesNSeynNuddvUX/fBTVrI6yapsAbApmVnxBBA=="
+}
