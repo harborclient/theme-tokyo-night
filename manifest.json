@@ -1,0 +1,30 @@
+{
+  "id": "com.harborclient.plugins.tokyo-night",
+  "name": "Tokyo Night Theme",
+  "version": "1.0.0",
+  "author": "HarborClient",
+  "description": "README.md",
+  "summary": "A Tokyo Night dark theme for HarborClient.",
+  "categories": ["themes", "dark"],
+  "screenshots": [
+    "https://raw.githubusercontent.com/harborclient/plugin-tokyo-night/main/screenshot.png"
+  ],
+  "homepage": "https://github.com/harborclient/plugin-tokyo-night",
+  "bugs": {
+    "url": "https://github.com/harborclient/plugin-tokyo-night/issues"
+  },
+  "engines": {
+    "harborclient": ">=2.5.0"
+  },
+  "permissions": ["ui"],
+  "contributes": {
+    "themes": [
+      {
+        "id": "tokyo-night",
+        "title": "Tokyo Night",
+        "type": "dark",
+        "import": "exported.json"
+      }
+    ]
+  }
+}

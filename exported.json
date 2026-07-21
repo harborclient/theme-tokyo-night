@@ -1,0 +1,22 @@
+{
+  "harborclientVersion": 1,
+  "harborclientExport": "theme",
+  "title": "Tokyo Night",
+  "type": "dark",
+  "theme": {
+    "surface": "#1a1b26",
+    "sidebar": "#16161e",
+    "sidebar-section": "#292e42",
+    "control": "#292e42",
+    "field": "rgba(255, 255, 255, 0.06)",
+    "separator": "rgba(255, 255, 255, 0.1)",
+    "text": "#c0caf5",
+    "text-secondary": "#a9b1d6",
+    "muted": "#565f89",
+    "accent": "#7aa2f7",
+    "selection": "rgba(122, 162, 247, 0.25)",
+    "danger": "#f7768e",
+    "warning": "#e0af68",
+    "success": "#9ece6a"
+  }
+}
